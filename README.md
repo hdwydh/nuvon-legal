@@ -14,7 +14,7 @@ Nuvon 的隐私政策与支持页，纯静态 HTML + CSS，无构建、无后端
 | 支持 | `https://hdwydh.github.io/nuvon-legal/support/` |
 
 > 仓库 `hdwydh/nuvon-legal` 已创建，本目录内容已上传到 `main`。
-> GitHub Pages 尚待仓库维护者在 **Settings → Pages** 启用；配置完成前这些 URL 还不会生效。
+> GitHub Pages 已启用；2026-12-19 已验证上述三个地址均返回 200，页面内容与本地一致。
 
 ## 文件
 
@@ -56,18 +56,18 @@ git commit -m "Add Nuvon privacy policy and support pages"
 git push origin main
 ```
 
-## 启用 GitHub Pages
+## GitHub Pages 设置（已启用）
 
-在仓库 **Settings → Pages**：Build and deployment → Source 选 **Deploy from a branch**，
-Branch 选 `main` / `/(root)`，保存并等待部署。
+当前设置为：Build and deployment → Source **Deploy from a branch**，Branch `main` / `/(root)`。
+如果以后需要在新 fork 或迁移后的仓库重新启用，在 **Settings → Pages** 选择相同配置即可。
 
-部署后直接访问两个 URL，确认 HTTPS、手机宽度排版与 `mailto:` 链接正常。
-再把这两个 URL 填到：
+三个地址均使用 HTTPS；已验证三个页面返回 200、页面内容与本地一致、`mailto:` 链接存在。
+App Store Connect 中填写：
 
 - App Store Connect → App 信息 → Privacy Policy URL / Support URL
 - App Store Connect → TestFlight → Test Information → Privacy Policy URL
-- `doc/release/app-store-metadata.json` / `app-store-connect-fill-sheet.md` 中的地址；
-  App 内「设置 → 关于」的隐私政策 / 支持与反馈入口代码已经写好，URL 生效后即可使用。
+- `doc/release/app-store-metadata.json` / `app-store-connect-fill-sheet.md` 中已写入这两个地址；
+  App 内「设置 → 关于」的隐私政策 / 支持与反馈入口已经写好并指向这两个地址。
 
 ## 说明
 
